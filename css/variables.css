@@ -1,0 +1,9 @@
+/* Paleta da Bruna: vinho e rosé das fotos */
+:root {
+  --brand: #8c3b4a; --brand-strong: #76323e; --brand-deep: #5c2731; --gold: #f6e4e2; --accent: #c0939b; --wine: #271115; --wine-deep: #1c0c0f;
+  --bg-1: #fdfafa; --bg-2: #fbf3f2; --bg-3: #f8e9e8; --bg-4: #76323e; --bg-5: #682c37; --bg-6: #5c2731; --bg-7: #461e25;
+  --text: #2b1f21; --text-muted: #634e52; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9eceb; --line: #faf2f0;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
